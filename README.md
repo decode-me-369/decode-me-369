@@ -88,16 +88,16 @@
 
 <p align="left">
 
-<a target="_blank">
+<!-- <a target="_blank">
 <img src="https://img.shields.io/badge/Data%20Engineer%20Professional-E65100?style=for-the-badge&logo=databricks&logoColor=white"/>
+</a> -->
+
+<a target="_blank">
+  <img src="https://img.shields.io/badge/Generative%20AI%20Engineer%20Associate-8ABCEB?style=for-the-badge&logo=databricks&logoColor=1F2937" alt="Generative AI Engineer Badge"/>
 </a>
 
 <a target="_blank">
 <img src="https://img.shields.io/badge/Data%20Engineer%20Associate-FF6F00?style=for-the-badge&logo=databricks&logoColor=white"/>
-</a>
-
-<a target="_blank">
-  <img src="https://img.shields.io/badge/Generative%20AI%20Engineer%20Associate-8ABCEB?style=for-the-badge&logo=databricks&logoColor=1F2937" alt="Generative AI Engineer Badge"/>
 </a>
 
 <a target="_blank">
